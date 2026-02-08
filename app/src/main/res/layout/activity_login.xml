@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:orientation="vertical"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".login">
+
+    <TextView
+        android:id="@+id/subtitleTV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:padding="8dp"
+        android:textAlignment="center"
+        android:text="LIST VIEW"
+        android:textColor="@color/cyan"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/log"
+            android:layout_marginTop="50dp"
+            android:hint="Enter Your Gmail"
+           android:textColor="@color/white"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+        </EditText>
+
+     <!-- OTP-->
+
+        <EditText
+            android:id="@+id/otp"
+            android:layout_marginTop="10dp"
+            android:hint="Createn OTP"
+            android:textColor="@color/white"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+        </EditText>
+
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <Button
+
+        android:id="@+id/BtnF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="300dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="15dp"
+        android:backgroundTint="@color/cyan"
+        android:padding="10dp"
+        android:layout_gravity="center"
+        android:paddingHorizontal="5dp"
+        android:text="Sign Out"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="20.sp"
+        android:textStyle="bold">
+
+    </Button>
+</LinearLayout>
+
+
+</LinearLayout>
